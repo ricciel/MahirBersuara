@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahir Bersuara | The Speaking Space</title>
+  <meta name="description" content="A beginner friendly public speaking community — providing a healthy room for you! Waktunya kamu #MahirBersuara." />
+  <meta name="theme-color" content="#4A050A" />
+
+  <!-- Editorial Serif + Clean Sans Fonts (matching @mahir.bersuara aesthetic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAVBAR
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="wordmark wordmark--light" aria-label="Mahir Bersuara Home">
+        <span class="wm-top">mahir</span>
+        <span class="wm-bottom"><span class="wm-dot">.</span> bersuara</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#tentang">Tentang</a>
+        <a href="#program">Program</a>
+        <a href="#behind-the-mic">Behind The Mic</a>
+        <a href="#tips">Tips Gugup</a>
+        <a href="#faq">QnA</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://bit.ly/KomunitasMahirBersuara" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+          Join Komunitas
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#program">Program Utama</a>
+      <a href="#behind-the-mic">Behind The Mic</a>
+      <a href="#tips">Tips Lawan Gugup</a>
+      <a href="#feed">Highlight Feed</a>
+      <a href="#faq">QnA Teman Tutur</a>
+      <a href="https://bit.ly/KomunitasMahirBersuara" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-block">
+        Join Grup WhatsApp →
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- =========================================================
+         HERO — Velvet Theater Curtain + Spotlight + Vintage Mic
+    ========================================================== -->
+    <section class="hero" aria-label="Mahir Bersuara Hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-curtain-mic.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-curtain-overlay"></div>
+        <div class="hero-spotlight-beam"></div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>The Speaking Space · Indonesia</span>
+        </div>
+
+        <h1 class="hero-title reveal reveal-d1">
+          <span class="hero-eyebrow-serif">Waktunya kamu</span>
+          <span class="hero-wordmark-display">
+            <em>mahir</em>
+            <span><i class="wm-dot-lg">.</i> bersuara</span>
+          </span>
+        </h1>
+
+        <p class="hero-subtitle reveal reveal-d2">
+          A beginner friendly public speaking community — <em>providing a healthy room for you</em> untuk latihan bicara tanpa takut dihakimi, bareng ribuan <strong>Teman Tutur</strong> di seluruh Indonesia.
+        </p>
+
+        <div class="hero-cta reveal reveal-d3">
+          <a href="https://bit.ly/KomunitasMahirBersuara" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+            <span>Gabung WhatsApp Community</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <button type="button" class="btn btn-ghost-cream btn-lg" data-open-modal="ambassadorModal">
+            <span>Student Ambassador Batch 1</span>
+          </button>
+        </div>
+
+        <div class="hero-meta reveal reveal-d4">
+          <div class="hero-meta-item">
+            <strong>2.019+</strong>
+            <span>Followers Instagram</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="hero-meta-item">
+            <strong>300+</strong>
+            <span>Alumni SUARA Bootcamp</span>
+          </div>
+          <div class="meta-divider" aria-hidden="true"></div>
+          <div class="hero-meta-item">
+            <strong>100%</strong>
+            <span>Beginner Friendly</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Torn-paper style organic divider into warm parchment -->
+      <div class="paper-edge paper-edge--bottom-cream" aria-hidden="true">
+        <svg viewBox="0 0 1440 68" preserveAspectRatio="none">
+          <path d="M0,38 C120,62 240,14 390,34 C540,54 660,12 820,30 C980,48 1110,16 1270,36 C1360,48 1410,30 1440,24 L1440,68 L0,68 Z" fill="#EFE8DA"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDITORIAL MARQUEE RIBBON
+    ========================================================== -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span><em>mahir . bersuara</em></span><i class="spark">✦</i>
+        <span>Providing a healthy room for you</span><i class="spark">✦</i>
+        <span>Teman Tutur</span><i class="spark">✦</i>
+        <span>SUARA Bootcamp</span><i class="spark">✦</i>
+        <span>Behind The Mic</span><i class="spark">✦</i>
+        <span>#SpeakForImpact</span><i class="spark">✦</i>
+        <span>#MahirBersuara</span><i class="spark">✦</i>
+        <span><em>mahir . bersuara</em></span><i class="spark">✦</i>
+        <span>Providing a healthy room for you</span><i class="spark">✦</i>
+        <span>Teman Tutur</span><i class="spark">✦</i>
+        <span>SUARA Bootcamp</span><i class="spark">✦</i>
+        <span>Behind The Mic</span><i class="spark">✦</i>
+        <span>#SpeakForImpact</span><i class="spark">✦</i>
+        <span>#MahirBersuara</span><i class="spark">✦</i>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         SECTION: TENTANG — Warm Parchment Paper + Maroon Bottom Glow
+    ========================================================== -->
+    <section class="section section--parchment" id="tentang">
+      <div class="parchment-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="micro-mark micro-mark--maroon">mahir . bersuara</span>
+          <h2 class="section-title section-title--dark">
+            Ruang aman buat suara yang <em>lagi belajar berani.</em>
+          </h2>
+          <p class="section-desc section-desc--dark">
+            Banyak orang punya ide bagus, tapi ketahan rasa gugup. Mahir Bersuara hadir buat pelajar, mahasiswa, dan pemula yang pengen mulai ngomong dari nol bareng circle yang suportif.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Editorial Quote Card matching IG parchment quote post -->
+          <article class="quote-poster reveal">
+            <span class="quote-poster-brand">mahir <i>.</i> bersuara</span>
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <blockquote class="quote-poster-text">
+              Once a word has been allowed to escape, it cannot be recalled.
+            </blockquote>
+            <p class="quote-poster-caption">
+              Karena setiap kata punya dampak — kita belajar bukan sekadar keras bicara, tapi berbicara dengan sadar, jujur, dan bermakna.
+            </p>
+            <div class="quote-poster-foot">
+              <span>Ruang Belajar · Teman Tutur</span>
+              <span class="line-accent" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- 4 Pillars -->
+          <div class="pillars-grid">
+            <div class="pillar-card reveal">
+              <div class="pillar-num">01</div>
+              <h3 class="pillar-title">Beginner <em>Friendly</em></h3>
+              <p>Nggak harus jago dulu buat mulai. Dari yang masih gemetaran pegang mic sampai calon MC panggung — semua mulai dari sini.</p>
+            </div>
+            <div class="pillar-card reveal reveal-d1">
+              <div class="pillar-num">02</div>
+              <h3 class="pillar-title">Healthy <em>Room</em></h3>
+              <p>Komunitas bebas judgment. Setiap kesalahan dianggap bagian dari proses tumbuh, bukan bahan buat ditertawakan.</p>
+            </div>
+            <div class="pillar-card reveal reveal-d2">
+              <div class="pillar-num">03</div>
+              <h3 class="pillar-title">Praktik <em>Nyata</em></h3>
+              <p>Lewat bootcamp, school outreach, sampai reel kolaborasi, kamu nggak cuma denger teori — tapi beneran turun latihan.</p>
+            </div>
+            <div class="pillar-card reveal reveal-d3">
+              <div class="pillar-num">04</div>
+              <h3 class="pillar-title">Teman <em>Tutur</em></h3>
+              <p>Bertemu ratusan pelajar, mahasiswa, dan pembicara muda dari berbagai kota & kampus buat saling dukung bertumbuh.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Divider Parchment → Velvet Maroon -->
+    <div class="paper-edge paper-edge--to-maroon" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+        <path d="M0,26 C180,60 360,4 540,30 C720,56 900,8 1080,34 C1240,56 1360,20 1440,28 L1440,64 L0,64 Z" fill="#4A050A"/>
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SECTION: PROGRAM UTAMA — Deep Velvet Maroon
+    ========================================================== -->
+    <section class="section section--maroon" id="program">
+      <div class="maroon-ambience" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="micro-mark micro-mark--gold">Program & Ruang Gerak</span>
+            <h2 class="section-title section-title--light">
+              Pilih panggung <em>pertamamu.</em>
+            </h2>
+          </div>
+          <p class="section-desc section-desc--light">
+            Dari rekrutmen Student Ambassador, bootcamp dua hari bareng mentor, sampai workshop langsung ke sekolah-sekolah.
+          </p>
+        </div>
+
+        <!-- FEATURED: Student Ambassador Batch 1 -->
+        <article class="ambassador-feature reveal">
+          <div class="ambassador-feature__glow" aria-hidden="true"></div>
+          <div class="ambassador-feature__left">
+            <div class="eyebrow-row">
+              <span class="pill pill--gold">Open Recruitment · Batch 1</span>
+              <span class="pill pill--outline">100% Gratis</span>
+            </div>
+            <h3 class="feature-title">
+              Student Ambassador <em>Guidebook</em>
+            </h3>
+            <p class="feature-lead">
+              <em>“gw buka student ambassador nih prikitiww!”</em> — Kesempatan buat kamu yang pengen jadi wajah sekaligus penggerak ruang aman public speaking di kampus & sekolahmu periode <strong>Januari – Maret 2027</strong>.
+            </p>
+
+            <div class="timeline-mini" aria-label="Timeline Student Ambassador">
+              <div class="tl-step">
+                <span class="tl-date">19 Des 2026</span>
+                <span class="tl-label">Open Registration</span>
+              </div>
+              <div class="tl-line" aria-hidden="true"></div>
+              <div class="tl-step">
+                <span class="tl-date">6 Jan 2027</span>
+                <span class="tl-label">Penutupan Seleksi</span>
+              </div>
+              <div class="tl-line" aria-hidden="true"></div>
+              <div class="tl-step">
+                <span class="tl-date">Jan – Mar 2027</span>
+                <span class="tl-label">Masa Bakti Batch 1</span>
+              </div>
+            </div>
+
+            <div class="feature-actions">
+              <button type="button" class="btn btn-gold" data-open-modal="ambassadorModal">
+                Buka Detail & Guidebook
+              </button>
+              <a href="https://bit.ly/PendaftaranSAMahirBersuara" target="_blank" rel="noopener noreferrer" class="btn btn-ghost-cream">
+                Daftar Sekarang ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="ambassador-feature__right">
+            <div class="guidebook-cover-card">
+              <div class="gc-spotlight" aria-hidden="true"></div>
+              <span class="gc-brand">mahir <i>.</i> bersuara</span>
+              <div class="gc-center">
+                <span class="gc-kicker">OFFICIAL</span>
+                <div class="gc-title">Student<br />Ambassador<br /><em>Guidebook</em></div>
+                <span class="gc-period">Batch 1 | Januari – Maret 2027</span>
+              </div>
+              <div class="gc-footer">
+                <span>Beginner Friendly</span>
+                <span>•</span>
+                <span>No Fee</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Secondary Program Cards (SUARA Bootcamp & #SpeakForImpact) -->
+        <div class="programs-grid">
+          <article class="program-card reveal">
+            <div class="program-card__media">
+              <img src="assets/bootcamp-stage.jpg" alt="Suasana panggung mikrofon dengan sorot lampu emas hangat di balik tirai merah maroon untuk SUARA Bootcamp" loading="lazy" />
+              <div class="program-card__scrim" aria-hidden="true"></div>
+              <span class="program-tag">2-Day Intensive</span>
+            </div>
+            <div class="program-card__body">
+              <div class="program-sub">Speaking · Amplify · Rise</div>
+              <h3 class="program-title">SUARA <em>Bootcamp</em></h3>
+              <p>Bootcamp dua hari (Day 1 & Day 2) khusus pemula yang diikuti <strong>300+ Teman Tutur</strong>. Lengkap dengan sesi mentoring, latihan langsung di depan peserta lain, dan feedback hangat.</p>
+              <div class="program-foot">
+                <span class="program-stat">300+ Peserta</span>
+                <button type="button" class="link-arrow" data-open-modal="bootcampModal">
+                  Lihat Ringkasan →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="program-card reveal reveal-d1">
+            <div class="program-card__media">
+              <img src="assets/speak-impact-room.jpg" alt="Workshop public speaking interaktif di depan pelajar dalam suasana ruangan hangat" loading="lazy" />
+              <div class="program-card__scrim" aria-hidden="true"></div>
+              <span class="program-tag">School Outreach</span>
+            </div>
+            <div class="program-card__body">
+              <div class="program-sub">Workshop · Kolaborasi Sekolah</div>
+              <h3 class="program-title"><em>#Speak</em>ForImpact</h3>
+              <p>Program kunjungan & workshop komunikasi untuk pelajar SMA/SMK. Episode perdana sukses digelar bareng siswa kelas 12 di <strong>SMK Bakti Idhata</strong> Jakarta.</p>
+              <div class="program-foot">
+                <span class="program-stat">Edisi Sekolah</span>
+                <button type="button" class="link-arrow" data-open-modal="impactModal">
+                  Ajak Kolaborasi →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Divider Velvet Maroon → Warm Parchment -->
+    <div class="paper-edge paper-edge--from-maroon" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+        <path d="M0,34 C200,8 420,58 640,30 C860,2 1080,54 1280,26 C1360,16 1410,24 1440,32 L1440,64 L0,64 Z" fill="#EFE8DA"/>
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SECTION: BEHIND THE MIC — Parchment Editorial Cards
+    ========================================================== -->
+    <section class="section section--parchment" id="behind-the-mic">
+      <div class="parchment-glow parchment-glow--soft" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="micro-mark micro-mark--maroon">mahir . bersuara</span>
+          <h2 class="section-title section-title--dark">
+            Behind The <em>Mic</em>
+          </h2>
+          <p class="section-desc section-desc--dark">
+            <strong>Vol. 02: Celebrating Women Who Inspire Through Their Voices</strong> — mengenal para MC, pembicara, dan kreator muda yang membangun kepercayaan diri dari panggung ke panggung.
+          </p>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter spotlight">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="filter-pill" data-filter="vol02" role="tab" aria-selected="false">Vol. 02 (01–05)</button>
+            <button type="button" class="filter-pill" data-filter="reel" role="tab" aria-selected="false">Collab Reels</button>
+          </div>
+        </div>
+
+        <div class="speakers-grid" id="speakersGrid">
+          <!-- 01/05 Anggi Marzuki -->
+          <article class="speaker-card reveal" data-category="vol02" data-speaker="anggi">
+            <div class="speaker-card__top">
+              <span>mahir <i>.</i> bersuara</span>
+              <span class="speaker-index">01/05</span>
+            </div>
+            <div class="speaker-portrait-slot" aria-label="Slot foto Anggi Marzuki">
+              <div class="portrait-brush" aria-hidden="true"></div>
+              <span class="portrait-monogram">AM</span>
+              <span class="portrait-hint">Foto speaker<br />siap dipasang</span>
+            </div>
+            <div class="speaker-card__info">
+              <h3 class="speaker-name">Anggi <em>Marzuki</em></h3>
+              <p class="speaker-role">Content Creator · Beasiswa Unggulan Awardee · Exchange at UM Law · Duta UI</p>
+              <span class="speaker-cta">Baca Highlight →</span>
+            </div>
+          </article>
+
+          <!-- 02/05 Dwisania -->
+          <article class="speaker-card reveal reveal-d1" data-category="vol02" data-speaker="dwisania">
+            <div class="speaker-card__top">
+              <span>mahir <i>.</i> bersuara</span>
+              <span class="speaker-index">02/05</span>
+            </div>
+            <div class="speaker-portrait-slot" aria-label="Slot foto Dwisania">
+              <div class="portrait-brush" aria-hidden="true"></div>
+              <span class="portrait-monogram">DW</span>
+              <span class="portrait-hint">Foto speaker<br />siap dipasang</span>
+            </div>
+            <div class="speaker-card__info">
+              <h3 class="speaker-name">Dwi<em>sania</em></h3>
+              <p class="speaker-role">Speaker · Digital Creator · Pemuda Pelopor Ciamis · Mojang Jawa Barat 2024</p>
+              <span class="speaker-cta">Baca Highlight →</span>
+            </div>
+          </article>
+
+          <!-- 03/05 Belinda Amelia -->
+          <article class="speaker-card reveal reveal-d2" data-category="vol02" data-speaker="belinda">
+            <div class="speaker-card__top">
+              <span>mahir <i>.</i> bersuara</span>
+              <span class="speaker-index">03/05</span>
+            </div>
+            <div class="speaker-portrait-slot" aria-label="Slot foto Belinda Amelia">
+              <div class="portrait-brush" aria-hidden="true"></div>
+              <span class="portrait-monogram">BA</span>
+              <span class="portrait-hint">Foto speaker<br />siap dipasang</span>
+            </div>
+            <div class="speaker-card__info">
+              <h3 class="speaker-name">Belinda <em>Amelia</em></h3>
+              <p class="speaker-role">Public Speaker · Master of Ceremony · Storyteller</p>
+              <span class="speaker-cta">Baca Highlight →</span>
+            </div>
+          </article>
+
+          <!-- 04/05 Serafin Ernesta -->
+          <article class="speaker-card reveal" data-category="vol02" data-speaker="serafin">
+            <div class="speaker-card__top">
+              <span>mahir <i>.</i> bersuara</span>
+              <span class="speaker-index">04/05</span>
+            </div>
+            <div class="speaker-portrait-slot" aria-label="Slot foto Serafin Ernesta">
+              <div class="portrait-brush" aria-hidden="true"></div>
+              <span class="portrait-monogram">SE</span>
+              <span class="portrait-hint">Foto speaker<br />siap dipasang</span>
+            </div>
+            <div class="speaker-card__info">
+              <h3 class="speaker-name">Serafin <em>Ernesta</em></h3>
+              <p class="speaker-role">Bilingual MC · Talent · Singer</p>
+              <span class="speaker-cta">Baca Highlight →</span>
+            </div>
+          </article>
+
+          <!-- 05/05 Cleo Ardelia -->
+          <article class="speaker-card reveal reveal-d1" data-category="vol02" data-speaker="cleo">
+            <div class="speaker-card__top">
+              <span>mahir <i>.</i> bersuara</span>
+              <span class="speaker-index">05/05</span>
+            </div>
+            <div class="speaker-portrait-slot" aria-label="Slot foto Cleo Ardelia">
+              <div class="portrait-brush" aria-hidden="true"></div>
+              <span class="portrait-monogram">CA</span>
+              <span class="portrait-hint">Foto speaker<br />siap dipasang</span>
+            </div>
+            <div class="speaker-card__info">
+              <h3 class="speaker-name">Cleo <em>Ardelia</em></h3>
+              <p class="speaker-role">MC · Talent · Brand Ambassador of BRI Bank</p>
+              <span class="speaker-cta">Baca Highlight →</span>
+            </div>
+          </article>
+
+          <!-- Special Reel: Trilingual MC with Salma -->
+          <article class="speaker-card speaker-card--reel reveal reveal-d2" data-category="reel" data-speaker="salma">
+            <div class="speaker-card__top">
+              <span>mahir <i>.</i> bersuara</span>
+              <span class="speaker-index">REEL</span>
+            </div>
+            <div class="speaker-portrait-slot" aria-label="Slot foto Salma Trilingual MC">
+              <div class="portrait-brush" aria-hidden="true"></div>
+              <span class="portrait-monogram">SL</span>
+              <span class="portrait-hint">ID · EN · RU</span>
+            </div>
+            <div class="speaker-card__info">
+              <h3 class="speaker-name">Trilingual MC <em>with Salma</em></h3>
+              <p class="speaker-role">Indonesian • English • Russian — @fitrisitisalma (#fibui #sasrus)</p>
+              <span class="speaker-cta">Lihat Cerita Reel →</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="asset-note reveal">
+          Catatan: Kartu potret di atas sudah disiapkan sesuai rasio dan gradasi <em>maroon vignette</em> ala feed IG agar gampang diganti foto asli speaker kapan pun.
+        </p>
+      </div>
+    </section>
+
+    <!-- Wave Divider Parchment → Velvet Maroon -->
+    <div class="paper-edge paper-edge--to-maroon" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+        <path d="M0,40 C220,10 420,54 660,26 C900,-2 1120,52 1320,24 C1390,14 1420,22 1440,28 L1440,64 L0,64 Z" fill="#4A050A"/>
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SECTION: INTERACTIVE TIPS CAROUSEL ("Ngomong Masih Gugup?")
+    ========================================================== -->
+    <section class="section section--maroon" id="tips">
+      <div class="maroon-ambience" aria-hidden="true"></div>
+      <div class="container">
+        <div class="tips-layout">
+          <div class="tips-intro reveal">
+            <span class="micro-mark micro-mark--gold">Carousel Edukasi</span>
+            <h2 class="section-title section-title--light">
+              Ngomong masih <em>Gugup?</em>
+            </h2>
+            <p class="section-desc section-desc--light">
+              Lo bakal jago ngomong kalau <strong>KONSISTEN</strong> ngelakuin 5 kebiasaan kecil ini. Geser kartu di samping buat mulai pemanasan hari ini!
+            </p>
+
+            <!-- Mini Breathing / Pause Timer -->
+            <div class="warmup-widget">
+              <div class="warmup-top">
+                <span class="warmup-label">Latihan Napas 15 Detik</span>
+                <span class="warmup-time" id="timerDisplay">00:15</span>
+              </div>
+              <p class="warmup-hint" id="timerHint">Tarik napas pelan sebelum mulai bicara biar suara stabil.</p>
+              <button type="button" class="btn btn-gold btn-sm" id="timerBtn">Mulai Latihan Napas</button>
+            </div>
+          </div>
+
+          <div class="carousel-wrapper reveal reveal-d1">
+            <div class="carousel-card" id="tipsCarousel" tabindex="0" aria-roledescription="carousel" aria-label="Tips mengatasi gugup saat berbicara">
+              <div class="carousel-card__header">
+                <span class="gc-brand">mahir <i>.</i> bersuara</span>
+                <span class="carousel-counter" id="slideCounter">01 / 05</span>
+              </div>
+
+              <div class="carousel-slides">
+                <div class="carousel-slide is-active" data-slide="0">
+                  <span class="slide-kicker">Kebiasaan 01</span>
+                  <h3 class="slide-title">Mulai dari <em>30 detik</em> suara sendiri.</h3>
+                  <p class="slide-body">Rekam cerita keseharianmu lewat voice note 30 detik setiap hari. Nggak perlu sempurna — biasain telingamu nyaman mendengar suaramu sendiri tanpa panik.</p>
+                  <div class="slide-action">🎯 Misi hari ini: Rekam 1 cerita seru tentang pagimu!</div>
+                </div>
+                <div class="carousel-slide" data-slide="1">
+                  <span class="slide-kicker">Kebiasaan 02</span>
+                  <h3 class="slide-title">Tahan <em>jeda</em>, bukan ngebut.</h3>
+                  <p class="slide-body">Gugup sering bikin tempo bicara melesat cepat. Tarik napas satu detik di tiap akhir kalimat — jeda singkat justru bikin kamu terdengar lebih tenang dan berwibawa.</p>
+                  <div class="slide-action">🎯 Misi hari ini: Ucapkan 1 paragraf dengan jeda 2 detik tiap titik.</div>
+                </div>
+                <div class="carousel-slide" data-slide="2">
+                  <span class="slide-kicker">Kebiasaan 03</span>
+                  <h3 class="slide-title">Ganti kata <em>pengisi</em> jadi diam.</h3>
+                  <p class="slide-body">Saat bingung mau bilang apa, daripada menyelipkan “eee...” atau “hmm...”, tutup mulut sebentar dan senyum tipis. Audiens tetap mengira kamu sedang berpikir strategis.</p>
+                  <div class="slide-action">🎯 Misi hari ini: Hitung berapa kali kamu bilang “eee” saat bercerita.</div>
+                </div>
+                <div class="carousel-slide" data-slide="3">
+                  <span class="slide-kicker">Kebiasaan 04</span>
+                  <h3 class="slide-title">Fokus ke <em>1 wajah ramah.</em></h3>
+                  <p class="slide-body">Kalau grogi lihat satu ruangan penuh, cari 1–2 orang yang mengangguk atau tersenyum. Bicara seolah lagi ngobrol santai bareng teman dekat, lalu pindahkan pandangan perlahan.</p>
+                  <div class="slide-action">🎯 Misi hari ini: Latih kontak mata 3 detik saat ngobrol sama teman.</div>
+                </div>
+                <div class="carousel-slide" data-slide="4">
+                  <span class="slide-kicker">Kebiasaan 05</span>
+                  <h3 class="slide-title">Latihan di <em>ruang aman.</em></h3>
+                  <p class="slide-body">Kepercayaan diri nggak turun dari langit — dia tumbuh dari pengulangan di lingkungan yang mendukung. Gabung bareng Teman Tutur biar kamu nggak berjuang sendirian.</p>
+                  <div class="slide-action">🎯 Misi hari ini: Sapa 1 teman baru di grup WhatsApp Mahir Bersuara!</div>
+                </div>
+              </div>
+
+              <div class="carousel-controls">
+                <button type="button" class="carousel-btn" id="prevSlide" aria-label="Slide sebelumnya">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Pilih slide tips">
+                  <button type="button" class="dot is-active" data-goto="0" aria-label="Slide 1"></button>
+                  <button type="button" class="dot" data-goto="1" aria-label="Slide 2"></button>
+                  <button type="button" class="dot" data-goto="2" aria-label="Slide 3"></button>
+                  <button type="button" class="dot" data-goto="3" aria-label="Slide 4"></button>
+                  <button type="button" class="dot" data-goto="4" aria-label="Slide 5"></button>
+                </div>
+                <button type="button" class="carousel-btn" id="nextSlide" aria-label="Slide berikutnya">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Divider Velvet Maroon → Warm Parchment -->
+    <div class="paper-edge paper-edge--from-maroon" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+        <path d="M0,26 C180,58 380,6 600,32 C820,58 1060,10 1260,36 C1350,48 1410,30 1440,24 L1440,64 L0,64 Z" fill="#EFE8DA"/>
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SECTION: SNAPSHOT FEED IG & PARTNERS
+    ========================================================== -->
+    <section class="section section--parchment" id="feed">
+      <div class="parchment-glow parchment-glow--soft" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="micro-mark micro-mark--maroon">@mahir.bersuara</span>
+            <h2 class="section-title section-title--dark">
+              Ritme feed <em>kami.</em>
+            </h2>
+          </div>
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer" class="btn btn-maroon">
+            Kunjungi Instagram ↗
+          </a>
+        </div>
+
+        <!-- 3x2 Alternating Maroon/Cream Grid Mirroring IG -->
+        <div class="ig-mosaic reveal">
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer" class="ig-tile ig-tile--maroon">
+            <span class="ig-wm">mahir <i>.</i> bersuara</span>
+            <span class="ig-tile-kicker">Viral Hook</span>
+            <p class="ig-tile-bold">“gw buka student ambassador nih prikitiww”</p>
+            <span class="ig-tile-meta">3.544 likes · 352 komen</span>
+          </a>
+
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer" class="ig-tile ig-tile--cream">
+            <span class="ig-wm">mahir <i>.</i> bersuara</span>
+            <span class="ig-tile-kicker">Guidebook</span>
+            <p class="ig-tile-serif">Student Ambassador <em>Batch 1</em></p>
+            <span class="ig-tile-meta">1.106 likes · Jan–Mar 2027</span>
+          </a>
+
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer" class="ig-tile ig-tile--maroon-alt">
+            <span class="ig-wm">mahir <i>.</i> bersuara</span>
+            <span class="ig-tile-kicker">Collab Reel</span>
+            <p class="ig-tile-serif">Trilingual MC <em>with Salma</em></p>
+            <span class="ig-tile-meta">Indonesian · English · Russian</span>
+          </a>
+
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer" class="ig-tile ig-tile--cream">
+            <span class="ig-wm">mahir <i>.</i> bersuara</span>
+            <span class="ig-tile-kicker">Behind The Mic</span>
+            <p class="ig-tile-serif">Vol. 02: <em>Women Who Inspire</em></p>
+            <span class="ig-tile-meta">884 likes · 5 Speaker</span>
+          </a>
+
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer" class="ig-tile ig-tile--maroon">
+            <span class="ig-wm">mahir <i>.</i> bersuara</span>
+            <span class="ig-tile-kicker">SUARA Bootcamp</span>
+            <p class="ig-tile-serif">Day 1 & Day 2 <em>Highlight</em></p>
+            <span class="ig-tile-meta">300+ Teman Tutur</span>
+          </a>
+
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer" class="ig-tile ig-tile--cream-vignette">
+            <span class="ig-wm">mahir <i>.</i> bersuara</span>
+            <span class="ig-tile-kicker">Quotes</span>
+            <p class="ig-tile-quote">“Once a word has been allowed to escape, it cannot be recalled.”</p>
+            <span class="ig-tile-meta">Simpan buat pengingat</span>
+          </a>
+        </div>
+
+        <!-- Partners / Collaborators -->
+        <div class="partners-bar reveal">
+          <span class="partners-label">Pernah berkolaborasi & didukung oleh</span>
+          <div class="partners-list">
+            <span>GenRe Indonesia</span>
+            <span>GenSmart</span>
+            <span>Temanmu Community</span>
+            <span>BL Journal</span>
+            <span>Perempuan Berbudaya</span>
+            <span>Suara Berkelas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave Divider Parchment → Velvet Maroon -->
+    <div class="paper-edge paper-edge--to-maroon" aria-hidden="true">
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+        <path d="M0,32 C240,60 440,8 680,34 C920,60 1140,12 1440,36 L1440,64 L0,64 Z" fill="#4A050A"/>
+      </svg>
+    </div>
+
+    <!-- =========================================================
+         SECTION: FAQ / QnA TEMAN TUTUR + FINAL JOIN CTA
+    ========================================================== -->
+    <section class="section section--maroon section--closing" id="faq">
+      <div class="maroon-ambience" aria-hidden="true"></div>
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-head reveal">
+            <span class="micro-mark micro-mark--gold">QnA Highlight</span>
+            <h2 class="section-title section-title--light">
+              Pertanyaan yang sering <em>masuk.</em>
+            </h2>
+            <p class="section-desc section-desc--light">
+              Masih ragu mau gabung karena introvert atau belum pernah jadi pembicara? Cek jawaban singkat ini dulu.
+            </p>
+            <div class="qna-sticker" aria-hidden="true">
+              <div class="qna-sticker__top">mahir <i>.</i> bersuara</div>
+              <div class="qna-sticker__body">
+                Yuk teman-teman kalau ada pertanyaan terkait komunitas atau Ambassador!
+              </div>
+              <div class="qna-sticker__input">Tanya lewat DM IG atau grup WA...</div>
+            </div>
+          </div>
+
+          <div class="accordion reveal reveal-d1" id="faqAccordion">
+            <div class="acc-item is-open">
+              <button type="button" class="acc-trigger" aria-expanded="true">
+                <span>Aku introvert banget & masih gugup, boleh ikut?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Boleh banget! Justru itu alasan Mahir Bersuara dibuat. Ini adalah ruang aman khusus pemula — kamu nggak wajib langsung jago, cukup bawa niat buat mencoba pelan-pelan.</p>
+              </div>
+            </div>
+            <div class="acc-item">
+              <button type="button" class="acc-trigger" aria-expanded="false">
+                <span>Apakah gabung komunitas & Student Ambassador berbayar?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Gabung grup WhatsApp komunitas Mahir Bersuara maupun pendaftaran Student Ambassador Batch 1 itu <strong>100% gratis</strong>.</p>
+              </div>
+            </div>
+            <div class="acc-item">
+              <button type="button" class="acc-trigger" aria-expanded="false">
+                <span>Gimana cara daftar Student Ambassador Batch 1?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Cukup baca ketentuannya di guidebook resmi lalu isi formulir pendaftaran selama periode 19 Des 2026 – 6 Jan 2027. Tombol akses langsungnya ada di bagian Program Utama web ini.</p>
+              </div>
+            </div>
+            <div class="acc-item">
+              <button type="button" class="acc-trigger" aria-expanded="false">
+                <span>Sekolah atau organisasiku mau ajak #SpeakForImpact, bisa?</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="acc-panel">
+                <p>Bisa banget! Kami terbuka untuk kolaborasi workshop, seminar, maupun konten edukasi bersama sekolah, kampus, atau komunitas lain lewat DM Instagram <code>@mahir.bersuara</code>.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FINAL CTA: Community Pass -->
+        <div class="join-cta reveal" id="join">
+          <div class="join-cta__text">
+            <span class="micro-mark micro-mark--gold">Join Here!</span>
+            <h2 class="join-title">
+              Siap tumbuh bareng <em>Teman Tutur?</em>
+            </h2>
+            <p class="join-desc">
+              Masuk ke grup WhatsApp komunitas Mahir Bersuara untuk dapet info sesi latihan, bootcamp, dan peluang kolaborasi lebih awal.
+            </p>
+            <div class="join-actions">
+              <a href="https://bit.ly/KomunitasMahirBersuara" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+                Masuk Grup WhatsApp →
+              </a>
+              <button type="button" class="btn btn-ghost-cream btn-lg" id="copyLinkBtn" data-copy="https://bit.ly/KomunitasMahirBersuara">
+                Salin Tautan Komunitas
+              </button>
+            </div>
+            <span class="copy-toast" id="copyToast" role="status" aria-live="polite"></span>
+          </div>
+
+          <!-- Cream Ticket / QR Ready Frame -->
+          <div class="community-pass">
+            <div class="pass-top">
+              <span class="pass-brand">mahir <i>.</i> bersuara</span>
+              <span class="pass-tag">ACCESS PASS</span>
+            </div>
+            <div class="pass-qr-slot" aria-label="Area siap pasang QR Code Grup WhatsApp">
+              <!-- Minimalist decorative placeholder QR frame until user provides actual WA QR PNG -->
+              <svg viewBox="0 0 120 120" width="124" height="124" aria-hidden="true" class="qr-svg">
+                <rect x="6" y="6" width="32" height="32" rx="4" fill="none" stroke="#4A050A" stroke-width="5"/>
+                <rect x="15" y="15" width="14" height="14" rx="2" fill="#4A050A"/>
+                <rect x="82" y="6" width="32" height="32" rx="4" fill="none" stroke="#4A050A" stroke-width="5"/>
+                <rect x="91" y="15" width="14" height="14" rx="2" fill="#4A050A"/>
+                <rect x="6" y="82" width="32" height="32" rx="4" fill="none" stroke="#4A050A" stroke-width="5"/>
+                <rect x="15" y="91" width="14" height="14" rx="2" fill="#4A050A"/>
+                <rect x="48" y="8" width="8" height="8" fill="#4A050A"/>
+                <rect x="62" y="8" width="8" height="16" fill="#4A050A"/>
+                <rect x="48" y="24" width="10" height="10" fill="#4A050A"/>
+                <rect x="48" y="46" width="24" height="24" rx="4" fill="#6E1109"/>
+                <circle cx="60" cy="58" r="5" fill="#F0E9DC"/>
+                <rect x="8" y="48" width="10" height="10" fill="#4A050A"/>
+                <rect x="24" y="52" width="12" height="8" fill="#4A050A"/>
+                <rect x="8" y="64" width="18" height="8" fill="#4A050A"/>
+                <rect x="82" y="48" width="10" height="14" fill="#4A050A"/>
+                <rect x="98" y="54" width="14" height="8" fill="#4A050A"/>
+                <rect x="82" y="68" width="30" height="6" fill="#4A050A"/>
+                <rect x="48" y="82" width="14" height="10" fill="#4A050A"/>
+                <rect x="68" y="82" width="12" height="20" fill="#4A050A"/>
+                <rect x="48" y="98" width="12" height="14" fill="#4A050A"/>
+                <rect x="88" y="86" width="10" height="10" fill="#4A050A"/>
+                <rect x="102" y="92" width="10" height="20" fill="#4A050A"/>
+                <rect x="86" y="104" width="12" height="8" fill="#4A050A"/>
+              </svg>
+              <span class="qr-caption">Slot QR Grup WA<br />(ganti gambar asli)</span>
+            </div>
+            <div class="pass-bottom">
+              <strong>Komunitas Mahir Bersuara</strong>
+              <span>bit.ly/KomunitasMahirBersuara</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="wordmark wordmark--light">
+          <span class="wm-top">mahir</span>
+          <span class="wm-bottom"><span class="wm-dot">.</span> bersuara</span>
+        </a>
+        <p>A beginner friendly public speaking community.<br />Providing a healthy room for you — #MahirBersuara.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#program">Program Utama</a>
+          <a href="#behind-the-mic">Behind The Mic</a>
+          <a href="#tips">Tips Lawan Gugup</a>
+        </div>
+        <div class="footer-col">
+          <h4>Terhubung</h4>
+          <a href="https://www.instagram.com/mahir.bersuara/" target="_blank" rel="noopener noreferrer">Instagram @mahir.bersuara</a>
+          <a href="https://bit.ly/KomunitasMahirBersuara" target="_blank" rel="noopener noreferrer">Grup WhatsApp Komunitas</a>
+          <a href="https://bit.ly/GuidebookSAMahirBersuara" target="_blank" rel="noopener noreferrer">Guidebook SA Batch 1</a>
+          <a href="https://bit.ly/PendaftaranSAMahirBersuara" target="_blank" rel="noopener noreferrer">Daftar SA Batch 1</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Mahir Bersuara | The Speaking Space · Indonesia</span>
+      <span>Built for Teman Tutur</span>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODALS (Ambassador Guidebook, Bootcamp, SpeakForImpact, Speaker Detail)
+  ========================================================== -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup dialog">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
