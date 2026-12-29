@@ -16,12 +16,13 @@ const mimeTypes = {
   ".png": "image/png",
   ".svg": "image/svg+xml",
   ".webp": "image/webp",
+  ".mp4": "video/mp4",
   ".ico": "image/x-icon"
 };
 
 const server = http.createServer((req, res) => {
-  const urlPath = (req.url || "/").split("?")[0];
-  let filePath = path.join(__dirname, urlPath === "/" ? "index.html" : urlPath);
+  const urlPath = decodeURIComponent((req.url || "/").split("?")[0]);
+  const filePath = path.join(__dirname, urlPath === "/" ? "index.html" : urlPath);
 
   if (!filePath.startsWith(__dirname)) {
     res.writeHead(403);
@@ -37,7 +38,30 @@ const server = http.createServer((req, res) => {
     }
 
     const ext = path.extname(filePath).toLowerCase();
-    res.writeHead(200, { "Content-Type": mimeTypes[ext] || "application/octet-stream" });
+    const contentType = mimeTypes[ext] || "application/octet-stream";
+    const range = req.headers.range;
+
+    if (range && ext === ".mp4") {
+      const [startStr, endStr] = range.replace(/bytes=/, "").split("-");
+      const start = Number.parseInt(startStr, 10);
+      const end = endStr ? Number.parseInt(endStr, 10) : stats.size - 1;
+      const chunkSize = end - start + 1;
+
+      res.writeHead(206, {
+        "Content-Range": `bytes ${start}-${end}/${stats.size}`,
+        "Accept-Ranges": "bytes",
+        "Content-Length": chunkSize,
+        "Content-Type": contentType
+      });
+      fs.createReadStream(filePath, { start, end }).pipe(res);
+      return;
+    }
+
+    res.writeHead(200, {
+      "Content-Type": contentType,
+      "Content-Length": stats.size,
+      ...(ext === ".mp4" ? { "Accept-Ranges": "bytes" } : {})
+    });
     fs.createReadStream(filePath).pipe(res);
   });
 });

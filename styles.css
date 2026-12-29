@@ -317,6 +317,49 @@ code {
   gap: 0.75rem;
 }
 
+/* Language Switcher (ID | EN) */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: rgba(246, 239, 229, 0.08);
+  border: 1px solid rgba(235, 208, 145, 0.28);
+  backdrop-filter: blur(8px);
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: rgba(246, 239, 229, 0.78);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.34rem 0.68rem;
+  border-radius: var(--radius-pill);
+  transition: background-color 0.22s var(--ease), color 0.22s var(--ease);
+}
+
+.lang-btn:hover {
+  color: var(--gold-glow);
+}
+
+.lang-btn.is-active {
+  background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+  color: #310408;
+}
+
+.lang-switch--mobile {
+  width: 100%;
+  margin-bottom: 0.45rem;
+}
+
+.lang-switch--mobile .lang-btn {
+  flex: 1;
+  padding: 0.48rem 0.7rem;
+  font-size: 0.8rem;
+}
+
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -540,7 +583,28 @@ code {
   display: flex;
   flex-wrap: wrap;
   gap: 0.85rem;
-  margin-bottom: 2.8rem;
+  margin-bottom: 1.05rem;
+}
+
+.hero-wa-line {
+  margin: 0 0 2.2rem;
+  font-size: 0.9rem;
+  color: var(--ink-light-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.hero-wa-line a {
+  color: var(--gold-bright);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-wa-line a:hover {
+  color: var(--gold-glow);
 }
 
 .hero-meta {
@@ -655,9 +719,9 @@ code {
 .section--parchment {
   background-color: var(--cream);
   background-image:
-    url("assets/parchment-texture.jpg"),
-    radial-gradient(circle at 20% 20%, rgba(255, 252, 245, 0.5), transparent 55%);
-  background-size: cover, auto;
+    linear-gradient(180deg, rgba(242, 236, 224, 0.56), rgba(239, 232, 218, 0.68)),
+    url("assets/canva-parchment.jpg");
+  background-size: auto, cover;
   background-position: center;
   color: var(--ink-dark);
 }
@@ -798,7 +862,7 @@ code {
   border-radius: var(--radius-lg);
   padding: 2.5rem 2.2rem;
   background:
-    radial-gradient(circle at 50% 108%, rgba(100, 11, 18, 0.78) 0%, rgba(100, 11, 18, 0.16) 44%, transparent 72%),
+    linear-gradient(180deg, rgba(247, 242, 233, 0.96) 0%, rgba(243, 236, 223, 0.94) 68%, rgba(92, 10, 17, 0.88) 88%, rgba(74, 5, 10, 0.96) 100%),
     var(--cream-soft);
   border: 1px solid rgba(100, 11, 18, 0.14);
   box-shadow: var(--shadow-soft);
@@ -1032,13 +1096,8 @@ code {
   border-radius: var(--radius-md);
   padding: 1.65rem 1.5rem;
   background:
-    repeating-linear-gradient(
-      90deg,
-      rgba(130, 20, 28, 0.38) 0px,
-      rgba(55, 4, 8, 0.55) 18px,
-      rgba(95, 12, 18, 0.42) 38px
-    ),
-    radial-gradient(circle at 18% 12%, rgba(255, 243, 214, 0.35), transparent 45%),
+    linear-gradient(180deg, rgba(45, 2, 6, 0.42), rgba(38, 2, 5, 0.72)),
+    url("assets/maroon-silk-bg.jpg") center/cover no-repeat,
     var(--maroon-dark);
   border: 1px solid rgba(235, 208, 145, 0.38);
   box-shadow: 0 24px 50px -15px rgba(0, 0, 0, 0.65);
@@ -1272,7 +1331,7 @@ code {
   border-radius: var(--radius-md);
   padding: 1.25rem 1.25rem 1.45rem;
   background:
-    linear-gradient(180deg, rgba(247, 242, 233, 0.85) 0%, rgba(239, 232, 218, 0.92) 55%, rgba(100, 11, 18, 0.88) 100%);
+    linear-gradient(180deg, rgba(247, 242, 233, 0.94) 0%, rgba(239, 232, 218, 0.92) 48%, rgba(100, 11, 18, 0.86) 72%, rgba(74, 5, 10, 0.96) 100%);
   border: 1px solid rgba(100, 11, 18, 0.18);
   box-shadow: var(--shadow-soft);
   display: flex;
@@ -1295,8 +1354,7 @@ code {
 
 .speaker-card--reel {
   background:
-    radial-gradient(circle at 50% 105%, rgba(110, 17, 9, 0.92) 0%, rgba(110, 17, 9, 0.24) 48%, transparent 72%),
-    var(--cream-soft);
+    linear-gradient(180deg, rgba(247, 242, 233, 0.95) 0%, rgba(239, 232, 218, 0.9) 46%, rgba(110, 17, 9, 0.9) 70%, rgba(66, 5, 10, 0.98) 100%);
 }
 
 .speaker-card__top {
@@ -1460,8 +1518,8 @@ code {
   border-radius: var(--radius-lg);
   padding: clamp(1.8rem, 3.5vw, 2.5rem);
   background:
-    radial-gradient(circle at 88% 12%, rgba(235, 208, 145, 0.14), transparent 44%),
-    linear-gradient(155deg, rgba(100, 11, 18, 0.88) 0%, rgba(45, 2, 6, 0.95) 100%);
+    linear-gradient(155deg, rgba(74, 5, 10, 0.86) 0%, rgba(35, 2, 5, 0.92) 100%),
+    url("assets/maroon-bistro-bg.jpg") center/cover no-repeat;
   border: 1px solid rgba(235, 208, 145, 0.3);
   box-shadow: var(--shadow-maroon);
   outline: none;
@@ -1604,6 +1662,138 @@ code {
   gap: 1.15rem;
 }
 
+.ig-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--maroon-dark);
+  border: 1px solid rgba(100, 11, 18, 0.22);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.32s var(--ease), box-shadow 0.32s var(--ease), border-color 0.32s var(--ease);
+}
+
+.ig-thumb > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.45s var(--ease);
+}
+
+.ig-thumb:hover,
+.ig-thumb:focus-visible {
+  transform: translateY(-5px);
+  border-color: var(--maroon);
+  box-shadow: 0 24px 48px -18px rgba(74, 5, 10, 0.48);
+  outline: none;
+}
+
+.ig-thumb:hover > img {
+  transform: scale(1.04);
+}
+
+.ig-thumb__badge-top {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 4;
+  padding: 0.24rem 0.62rem;
+  border-radius: var(--radius-pill);
+  background: rgba(38, 2, 5, 0.74);
+  border: 1px solid rgba(235, 208, 145, 0.36);
+  color: var(--cream-soft);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  backdrop-filter: blur(6px);
+}
+
+.ig-thumb__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  padding: 2.1rem 1rem 0.9rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(36, 2, 5, 0.84) 70%, rgba(36, 2, 5, 0.96) 100%);
+  color: var(--cream-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+}
+
+.ig-thumb__caption span {
+  font-weight: 600;
+}
+
+.ig-thumb__caption strong {
+  color: var(--gold-bright);
+  white-space: nowrap;
+}
+
+/* Guidebook thumbnail matching IG Row 1 Col 2 */
+.ig-thumb--guidebook > img {
+  object-position: 72% center;
+  filter: saturate(1.12) brightness(0.78);
+}
+
+.ig-thumb__guidebook-ui {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem 1.2rem 2.6rem;
+  background:
+    linear-gradient(135deg, rgba(255, 243, 214, 0.16) 0%, transparent 45%),
+    linear-gradient(180deg, rgba(58, 4, 9, 0.52) 0%, rgba(45, 2, 6, 0.64) 100%);
+}
+
+.ig-thumb__logo {
+  position: absolute;
+  top: 1.15rem;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+.ig-thumb__guidebook-text {
+  color: var(--cream-soft);
+}
+
+.ig-thumb__guidebook-text strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.65rem, 2.5vw, 2.2rem);
+  font-weight: 600;
+  line-height: 0.96;
+  text-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  margin-bottom: 0.55rem;
+}
+
+.ig-thumb__guidebook-text em {
+  color: var(--gold-glow);
+}
+
+.ig-thumb__guidebook-text span {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: rgba(246, 239, 229, 0.9);
+}
+
 .ig-tile {
   aspect-ratio: 4 / 4.25;
   border-radius: var(--radius-md);
@@ -1637,16 +1827,42 @@ code {
   color: var(--cream-soft);
 }
 
+.ig-wm-logo {
+  height: 22px;
+  width: auto;
+  object-fit: contain;
+  align-self: flex-start;
+  opacity: 0.88;
+}
+
+.ig-tile--silk {
+  background:
+    linear-gradient(180deg, rgba(58, 4, 9, 0.55) 0%, rgba(35, 2, 5, 0.88) 100%),
+    url("assets/maroon-silk-bg.jpg") center/cover no-repeat;
+}
+
+.ig-tile--window {
+  background:
+    linear-gradient(180deg, rgba(45, 2, 6, 0.48) 0%, rgba(30, 2, 4, 0.88) 100%),
+    url("assets/maroon-window.jpg") center/cover no-repeat;
+}
+
+.ig-tile--bistro {
+  background:
+    linear-gradient(180deg, rgba(52, 4, 9, 0.58) 0%, rgba(32, 2, 5, 0.9) 100%),
+    url("assets/maroon-bistro-bg.jpg") center/cover no-repeat;
+}
+
 .ig-tile--cream {
   background:
-    radial-gradient(circle at 50% 110%, rgba(100, 11, 18, 0.34), transparent 58%),
+    linear-gradient(180deg, rgba(247, 242, 233, 0.94) 0%, rgba(235, 226, 209, 0.96) 66%, rgba(100, 11, 18, 0.28) 100%),
     var(--cream-soft);
   color: var(--maroon-dark);
 }
 
 .ig-tile--cream-vignette {
   background:
-    radial-gradient(circle at 50% 115%, rgba(100, 11, 18, 0.52), transparent 62%),
+    linear-gradient(180deg, rgba(247, 242, 233, 0.94) 0%, rgba(235, 226, 209, 0.95) 58%, rgba(100, 11, 18, 0.44) 100%),
     var(--cream-soft);
   color: var(--maroon-dark);
 }
@@ -2163,6 +2379,649 @@ code {
 .reveal-d4 { transition-delay: 0.32s; }
 
 /* =========================================================
+   OFFICIAL REAL BRAND ASSETS OVERRIDES
+========================================================= */
+.brand-logo {
+  display: block;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-logo--nav {
+  height: 36px;
+}
+
+.brand-logo--footer {
+  height: 44px;
+}
+
+.hero-logo-img {
+  display: block;
+  width: min(100%, 490px);
+  height: auto;
+  margin-top: 0.35rem;
+  filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.5));
+}
+
+.quote-logo-img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  align-self: flex-start;
+}
+
+.gc-logo-img {
+  position: relative;
+  height: 34px;
+  width: auto;
+  object-fit: contain;
+}
+
+.card-logo-mini {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+}
+
+.card-logo-mini--cream {
+  height: 28px;
+}
+
+.pass-logo-img {
+  height: 26px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Real Core Team Showcase & 4 Pillars Row */
+.team-showcase {
+  margin: 0;
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(100, 11, 18, 0.18);
+  box-shadow: var(--shadow-soft);
+  background: #1f1b1b;
+  display: flex;
+  flex-direction: column;
+  min-height: 390px;
+}
+
+.team-showcase img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  flex: 1;
+}
+
+.team-showcase figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.5rem 1.4rem 1.15rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(45, 2, 6, 0.88) 72%, rgba(45, 2, 6, 0.96) 100%);
+  color: var(--cream-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+}
+
+.team-showcase figcaption strong {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.32rem;
+  color: var(--gold-glow);
+}
+
+.team-showcase figcaption span {
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.pillars-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-top: 1.65rem;
+}
+
+/* Program Card Real Media (Bootcamp Collage & Video Player) */
+.program-card__media--contain {
+  background: var(--maroon-dark);
+  aspect-ratio: 4 / 3.4;
+}
+
+.program-card__media--contain img {
+  object-fit: contain;
+  background: var(--maroon-dark);
+}
+
+.program-card__media--video {
+  background: #140204;
+  aspect-ratio: 4 / 3.4;
+}
+
+.program-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.suara-strip {
+  margin-top: 2.2rem;
+  padding: 1rem 1.4rem;
+  border-radius: var(--radius-md);
+  background: rgba(25, 1, 3, 0.46);
+  border: 1px solid rgba(235, 208, 145, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.suara-strip img {
+  width: 100%;
+  max-width: 980px;
+  height: auto;
+  display: block;
+}
+
+/* Behind The Mic Vol. 02 — Real 5-Speaker Group Poster Banner */
+.btm-group-banner {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(100, 11, 18, 0.18);
+  box-shadow: var(--shadow-soft);
+  background:
+    linear-gradient(180deg, rgba(247, 242, 233, 0.84) 0%, rgba(239, 232, 218, 0.9) 100%),
+    url("assets/canva-parchment.jpg") center/cover;
+  padding: 1.8rem 1.5rem 0;
+  margin-bottom: 2.2rem;
+}
+
+.btm-group-brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-inline: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.btm-group-brand img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+.btm-group-brand span {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--maroon-dark);
+}
+
+.btm-group-brand em {
+  font-style: italic;
+  font-weight: 600;
+}
+
+.btm-group-cast {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: end;
+  gap: 0;
+  height: clamp(210px, 28vw, 330px);
+  padding-inline: clamp(0.25rem, 2vw, 1.5rem);
+  z-index: 2;
+}
+
+.btm-cutout {
+  width: 112%;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  justify-self: center;
+  filter: drop-shadow(0 12px 18px rgba(45, 2, 6, 0.22));
+  transition: transform 0.35s var(--ease);
+}
+
+.btm-cutout:hover {
+  transform: translateY(-6px) scale(1.03);
+  z-index: 5;
+}
+
+.btm-cutout--2,
+.btm-cutout--4 {
+  height: 92%;
+}
+
+.btm-torn-edge {
+  position: relative;
+  display: block;
+  width: 104%;
+  max-width: none;
+  margin-left: -2%;
+  margin-top: -54px;
+  height: 104px;
+  object-fit: cover;
+  object-position: top center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.btm-group-caption {
+  position: relative;
+  z-index: 4;
+  margin-top: -42px;
+  padding: 0 1.4rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  color: var(--cream-soft);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.08rem;
+}
+
+.btm-group-caption span:last-child {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+}
+
+/* Individual Verified Speaker Cutout Card */
+.speaker-card--photo {
+  overflow: hidden;
+  padding-bottom: 1.35rem;
+}
+
+.speaker-cutout-wrap {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 225px;
+  margin: -0.4rem -0.5rem -1.2rem;
+  pointer-events: none;
+}
+
+.speaker-cutout-wrap img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: drop-shadow(0 10px 18px rgba(45, 2, 6, 0.25));
+  transition: transform 0.35s var(--ease);
+}
+
+.speaker-card--photo:hover .speaker-cutout-wrap img {
+  transform: scale(1.04) translateY(-4px);
+}
+
+.speaker-card--photo .speaker-card__info {
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(180deg, transparent 0%, rgba(68, 5, 10, 0.88) 38%, rgba(56, 4, 9, 0.96) 100%);
+  margin: -1.4rem -1.25rem -1.35rem;
+  padding: 2.2rem 1.25rem 1.35rem;
+}
+
+/* Email Line & Modal Media */
+.join-email-line {
+  margin: 0.95rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-light-muted);
+}
+
+.join-email-line a,
+.inline-gold-link {
+  color: var(--gold-bright);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.join-email-line a:hover,
+.inline-gold-link:hover {
+  color: var(--gold-glow);
+}
+
+.modal-media-box {
+  margin: 0.85rem 0 1.2rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(235, 208, 145, 0.24);
+  background: #1a0305;
+}
+
+.modal-media-box img,
+.modal-media-box video {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  display: block;
+}
+
+.modal-media-box--poster img {
+  max-height: 430px;
+  margin-inline: auto;
+  background: #230306;
+}
+
+.modal-quote {
+  margin: 0.9rem 0 0;
+  padding: 0.85rem 1.05rem;
+  border-left: 3px solid var(--gold-bright);
+  border-radius: 0 10px 10px 0;
+  background: rgba(235, 208, 145, 0.1);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.18rem;
+  line-height: 1.45;
+  color: var(--gold-glow);
+}
+
+/* Official Finished 4:5 Instagram Posters Grid (Behind The Mic Vol. 02 + Salma) */
+.speakers-grid--posters {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.45rem;
+}
+
+.poster-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: var(--maroon-dark);
+  border: 1px solid rgba(100, 11, 18, 0.22);
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  transition: transform 0.32s var(--ease), box-shadow 0.32s var(--ease), border-color 0.32s var(--ease);
+}
+
+.poster-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.45s var(--ease);
+}
+
+.poster-card:hover,
+.poster-card:focus-visible {
+  transform: translateY(-6px);
+  border-color: var(--maroon);
+  box-shadow: 0 26px 52px -18px rgba(74, 5, 10, 0.52);
+  outline: none;
+}
+
+.poster-card:hover img {
+  transform: scale(1.03);
+}
+
+.poster-card.is-hidden {
+  display: none;
+}
+
+.poster-card__overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 2.4rem 1.1rem 1rem;
+  background: linear-gradient(180deg, transparent 0%, rgba(45, 2, 6, 0.82) 70%, rgba(45, 2, 6, 0.96) 100%);
+  color: var(--cream-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.28s var(--ease), transform 0.28s var(--ease);
+}
+
+.poster-card:hover .poster-card__overlay,
+.poster-card:focus-visible .poster-card__overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.poster-card__overlay span {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.poster-card__overlay strong {
+  font-size: 0.78rem;
+  color: var(--gold-bright);
+  white-space: nowrap;
+}
+
+/* Real Scannable WhatsApp QR Code */
+.pass-qr-slot--real {
+  padding: 0.65rem 0.65rem 0.75rem;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px -12px rgba(45, 2, 6, 0.28);
+}
+
+.qr-real-img {
+  width: 178px;
+  height: 178px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+.link-mini-maroon {
+  margin-top: 0.38rem;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--maroon);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link-mini-maroon:hover {
+  color: var(--maroon-lit);
+}
+
+@media (hover: none) {
+  .poster-card__overlay {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* =========================================================
+   MBC 2027 FEATURED FLAGSHIP CARD (#utama)
+========================================================= */
+.section--flagship .ambassador-feature {
+  margin-bottom: 0;
+}
+
+.mbc-feature {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.32fr 0.78fr;
+  gap: 2.5rem;
+  align-items: center;
+  padding: clamp(2rem, 4vw, 3.2rem);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 86% 14%, rgba(235, 208, 145, 0.2), transparent 46%),
+    linear-gradient(128deg, rgba(138, 22, 31, 0.72) 0%, rgba(56, 4, 9, 0.94) 58%, rgba(32, 2, 5, 0.98) 100%);
+  border: 1px solid rgba(235, 208, 145, 0.42);
+  box-shadow: 0 28px 66px -22px rgba(20, 1, 3, 0.72);
+  margin-bottom: 2.2rem;
+  overflow: hidden;
+}
+
+.mbc-feature__glow {
+  position: absolute;
+  top: -35%;
+  left: -8%;
+  width: 56%;
+  height: 145%;
+  background: radial-gradient(circle, rgba(255, 243, 214, 0.14), transparent 64%);
+  pointer-events: none;
+}
+
+.mbc-feature__left,
+.mbc-feature__right {
+  position: relative;
+  z-index: 2;
+}
+
+.mbc-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+  max-width: 420px;
+  margin-bottom: 1.4rem;
+}
+
+.mbc-cd-box {
+  background: rgba(25, 1, 3, 0.54);
+  border: 1px solid rgba(235, 208, 145, 0.3);
+  border-radius: 12px;
+  padding: 0.65rem 0.5rem;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+.mbc-cd-box strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--gold-bright);
+  font-variant-numeric: tabular-nums;
+}
+
+.mbc-cd-box span {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-light-muted);
+}
+
+.mbc-tracks-mini {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1.7rem;
+}
+
+.mbc-track-pill {
+  background: rgba(25, 1, 3, 0.42);
+  border: 1px solid rgba(235, 208, 145, 0.22);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.mbc-track-lang {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold-bright);
+}
+
+.mbc-track-pill strong {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  line-height: 1.1;
+  color: var(--cream-soft);
+}
+
+.mbc-track-pill > span:last-child {
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--ink-light-muted);
+}
+
+.mbc-qr-card {
+  width: 100%;
+  max-width: 300px;
+  margin-inline: auto;
+  background: var(--cream-soft);
+  color: var(--maroon-dark);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.3rem;
+  text-align: center;
+  box-shadow: 0 24px 52px -16px rgba(0, 0, 0, 0.68);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  transform: rotate(-1.2deg);
+  transition: transform 0.35s var(--ease);
+}
+
+.mbc-qr-card:hover {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+.mbc-qr-frame {
+  background: #ffffff;
+  border: 1px solid rgba(100, 11, 18, 0.14);
+  border-radius: 12px;
+  padding: 0.65rem;
+}
+
+.mbc-qr-frame img {
+  width: 184px;
+  height: 184px;
+  object-fit: contain;
+  display: block;
+}
+
+.mbc-qr-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.mbc-qr-foot strong {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--maroon-dark);
+}
+
+.mbc-qr-foot span {
+  font-size: 0.75rem;
+  color: var(--ink-muted);
+}
+
+/* =========================================================
    RESPONSIVE BREAKPOINTS
 ========================================================= */
 @media (max-width: 980px) {
@@ -2175,6 +3034,7 @@ code {
   }
 
   .about-grid,
+  .mbc-feature,
   .ambassador-feature,
   .tips-layout,
   .faq-layout,
@@ -2191,6 +3051,10 @@ code {
     grid-template-columns: 1fr;
   }
 
+  .pillars-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .guidebook-cover-card {
     max-width: 280px;
   }
@@ -2201,14 +3065,36 @@ code {
     width: min(100% - 1.5rem, var(--container));
   }
 
-  .nav-actions .btn {
+  .nav-actions .btn,
+  .nav-actions .lang-switch {
     display: none;
   }
 
   .pillars-grid,
+  .pillars-row,
+  .mbc-tracks-mini,
   .speakers-grid,
   .ig-mosaic {
     grid-template-columns: 1fr;
+  }
+
+  .btm-group-cast {
+    height: 180px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .btm-torn-edge {
+    height: 78px;
+    margin-top: -36px;
+  }
+
+  .btm-group-caption {
+    margin-top: -30px;
+    font-size: 0.95rem;
+  }
+
+  .hero-logo-img {
+    width: min(100%, 330px);
   }
 
   .timeline-mini {
